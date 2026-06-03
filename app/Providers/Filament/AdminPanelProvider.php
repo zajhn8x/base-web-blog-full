@@ -2,6 +2,7 @@
 
 namespace App\Providers\Filament;
 
+use AjayDhakal\FilamentStory\FilamentStoryPlugin;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\AuthenticateSession;
 use Filament\Http\Middleware\DisableBladeIconComponents;
@@ -41,6 +42,8 @@ class AdminPanelProvider extends PanelProvider
                 AccountWidget::class,
                 FilamentInfoWidget::class,
             ])
+            ->plugin(FilamentStoryPlugin::make())
+
             ->middleware([
                 EncryptCookies::class,
                 AddQueuedCookiesToResponse::class,
