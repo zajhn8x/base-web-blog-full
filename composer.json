@@ -23,6 +23,7 @@
         "laravel/sanctum": "^4.0",
         "laravel/tinker": "^2.8",
         "league/flysystem-aws-s3-v3": "^3.32",
+        "mradder/filament-logger": "^1.4",
         "spatie/laravel-flare": "^2.2",
         "squirephp/countries-en": "^3.3",
         "squirephp/currencies-en": "^3.3"
